@@ -1,0 +1,193 @@
+:root {
+  --accent: #1d6f63;
+  --accent-soft: #e6f2ef;
+  --bg: #f6f4ef;
+  --card: #ffffff;
+  --text: #1c242b;
+  --muted: #556270;
+  --border: #e5e1d8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  padding: 28px 16px;
+}
+
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  background: var(--card);
+  border-radius: 18px;
+  padding: 36px 32px;
+  box-shadow: 0 14px 34px rgba(28, 36, 43, 0.07);
+  border: 1px solid var(--border);
+  border-top: 6px solid var(--accent);
+}
+
+.nav-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-menu a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--bg);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+header {
+  margin-bottom: 26px;
+}
+
+h1 {
+  font-size: 2.05rem;
+  line-height: 1.2;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.tagline {
+  font-size: 1.05rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.about {
+  margin-bottom: 28px;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin-bottom: 14px;
+  color: var(--text);
+}
+
+.highlights {
+  list-style: none;
+  display: grid;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.highlights li {
+  background: var(--bg);
+  padding: 15px 18px;
+  border-radius: 12px;
+  border-left: 4px solid var(--accent);
+  color: var(--text);
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.achievement-card {
+  background: var(--bg);
+  padding: 18px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.achievement-card h3 {
+  font-size: 1.02rem;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.achievement-card p {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.project-item {
+  background: var(--bg);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  margin-bottom: 20px;
+}
+
+.project-item h3 {
+  font-size: 1.08rem;
+  margin-bottom: 12px;
+  color: var(--text);
+}
+
+.project-item p {
+  color: var(--muted);
+  margin-top: 12px;
+  font-size: 0.96rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+.contact {
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.contact a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  body {
+    padding: 16px 12px;
+  }
+
+  .container {
+    padding: 24px 18px;
+    border-radius: 14px;
+  }
+
+  h1 {
+    font-size: 1.65rem;
+  }
+
+  .achievements-grid {
+    grid-template-columns: 1fr;
+  }
+}
